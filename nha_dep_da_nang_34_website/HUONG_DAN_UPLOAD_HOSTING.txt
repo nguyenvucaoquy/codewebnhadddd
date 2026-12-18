@@ -1,0 +1,23 @@
+HUONG DAN UPLOAD WEBSITE NHA DEP DA NANG 34 LEN HOSTING & DOMAIN
+================================================================
+
+1. CAU TRUC GOI FILE
+- index.html                      : File trang chu chinh (chay tren hosting)
+- images/                         : Thu muc chua toan bo 30 anh kien truc sach logo
+- nha_dep_da_nang_34_singlefile.html : Ban 1 file duy nhat (da nhung san anh)
+
+2. CACH UPLOAD LEN HOSTING (cPanel / DirectAdmin)
+- Dang nhap trang quan tri Hosting -> mo File Manager -> vao thu muc public_html
+- Upload file nha_dep_da_nang_34_website.zip (hoac upload truc tiep file index.html va thu muc images/)
+- Neu upload file zip, bam Extract (Giai nen) ngay trong thu muc public_html
+  sao cho file index.html nam truc tiep trong public_html/index.html
+- Dam bao ten mien da tro DNS ve IP Hosting va bat SSL (HTTPS) mien phi.
+
+3. CACH UPLOAD NHANH LEN NETLIFY / CLOUDFLARE PAGES (MIEN PHI)
+- Keo tha ca thu muc da giai nen (chua index.html va images/) vao https://app.netlify.com/drop
+- Sau khi len mang, vao Domain management de gan ten mien nhadepdanang34.com.
+
+4. KICH HOAT FORM NHAN TU VAN VE GMAIL (luudinhphung@gmail.com)
+- Sau khi website da chay tren ten mien that, hay gui thu 1 form lien he dau tien.
+- Mo hop thu luudinhphung@gmail.com, tim email tu FormSubmit va bam nut xac nhan (Activate).
+- Tu lan thu 2 tro di, moi yeu cau tu van se tu dong gui thang ve Gmail.
